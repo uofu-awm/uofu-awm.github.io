@@ -1,6 +1,7 @@
 ---
 name: 'Anne Fayolle'
 role: 'Speaker Series'
+photo: '/images/officers/anne-fayolle.jpg'
 # term: '2023–2024 archive'
 order: 9
 ---

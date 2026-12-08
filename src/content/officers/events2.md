@@ -1,6 +1,7 @@
 ---
 name: 'Connor Shrader'
 role: 'Events'
+photo: '/images/officers/connor-shrader.jpeg'
 # term: '2023–2024 archive'
 order: 6
 ---

@@ -1,6 +1,7 @@
 ---
 name: 'Cristina Miyasato'
 role: 'Undergraduate Involvement'
+photo: '/images/officers/cristina-miyasato.jpeg'
 # term: ''
 order: 10
 ---

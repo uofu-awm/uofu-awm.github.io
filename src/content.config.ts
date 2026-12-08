@@ -36,6 +36,7 @@ const officers = defineCollection({
   schema: z.object({
     name: z.string(),
     role: z.string(),
+    photo: z.string().optional(),
     term: z.string().optional(),
     email: z.string().email().optional(),
     pronouns: z.string().optional(),

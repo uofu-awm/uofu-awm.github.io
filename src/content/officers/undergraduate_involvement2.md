@@ -1,6 +1,7 @@
 ---
 name: 'Lisa Song'
 role: 'Undergraduate Involvement'
+photo: '/images/officers/lisa-song.jpg'
 # term: ''
 order: 10
 ---

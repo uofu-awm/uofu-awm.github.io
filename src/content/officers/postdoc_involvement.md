@@ -1,6 +1,7 @@
 ---
 name: 'Leslie Mavrakis'
 role: 'Post-doc Involvement'
+photo: '/images/officers/leslie-mavrakis.jpeg'
 # term: '2023–2024 archive'
 order: 11
 ---

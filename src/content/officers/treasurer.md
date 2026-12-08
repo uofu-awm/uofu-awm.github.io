@@ -1,6 +1,7 @@
 ---
 name: 'Ben Leviloff'
 role: 'Treasurer'
+photo: '/images/officers/ben-leviloff.jpg'
 # term: '2023–2024 archive'
 order: 3
 ---
