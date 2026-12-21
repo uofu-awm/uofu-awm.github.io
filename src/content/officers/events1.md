@@ -1,6 +1,7 @@
 ---
 name: 'Dimas Sanjoyo'
 role: 'Events'
+photo: '/images/officers/dimas-sanjoyo.jpeg'
 # term: '2023–2024 archive'
 order: 6
 ---

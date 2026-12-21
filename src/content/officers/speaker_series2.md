@@ -1,6 +1,7 @@
 ---
 name: 'Carrie Vanty'
 role: 'Speaker Series'
+photo: '/images/officers/carrie-vanty.jpeg'
 # term: '2023–2024 archive'
 order: 9
 ---

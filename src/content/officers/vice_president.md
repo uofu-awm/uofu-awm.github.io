@@ -1,6 +1,7 @@
 ---
 name: 'Alice Ponte'
 role: 'Vice President'
+photo: '/images/officers/alice-ponte.jpeg'
 # term: '2023–2024 archive'
 # email: 'uofuAWM@math.utah.edu'
 order: 2

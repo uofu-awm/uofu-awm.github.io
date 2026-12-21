@@ -1,6 +1,6 @@
 ---
 title: 'Mentoring'
-summary: 'The mentoring network matches undergraduate students studying math with graduate student mentors.'
+summary: 'The mentoring program matches undergraduate students studying math with graduate student mentors.'
 audience: 'Undergraduate and graduate students'
 schedule: 'Matches and sign-ups are announced each academic year.'
 contact: 'uofuAWM@math.utah.edu'
